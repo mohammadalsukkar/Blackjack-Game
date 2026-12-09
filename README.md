@@ -21,4 +21,4 @@ A simple Blackjack game built with HTML, CSS, and JavaScript.
 
 ## Author
 
-Mohammad Alsukkar
+Mohammad Al Sukkar
